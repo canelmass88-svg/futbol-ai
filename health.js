@@ -1,0 +1,1 @@
+export async function onRequestGet(){return new Response(JSON.stringify({ok:true,service:'FUTBOL AI Cloudflare Pages Functions',time:new Date().toISOString()}),{headers:{'Content-Type':'application/json','Cache-Control':'no-store'}})}
